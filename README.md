@@ -4,6 +4,6 @@ A film camera for iPhone and iPhone Duo by Yukun Sun. This repository hosts the 
 
 - Support / 支持: https://yksun.github.io/FilmRue/
 - Privacy Policy / 隐私政策: https://yksun.github.io/FilmRue/privacy.html
-- Contact / 联系: sunyukun9@gmail.com
+- Contact / 联系: filmrue@ysun.dev
 
 © 2026 Yukun Sun
